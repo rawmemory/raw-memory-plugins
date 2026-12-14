@@ -8,6 +8,29 @@
   "displayName": "Raw Memory",
   "extensions": {
     "com.openai": {
+      "interface": {
+        "brandColor": "#111111",
+        "capabilities": [
+          "Recall local memory",
+          "Expand source evidence",
+          "Update preferences"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/icon.png",
+        "defaultPrompt": [
+          "What did we decide last time?",
+          "Remember my preferred report format."
+        ],
+        "developerName": "Shenzhen Shuxing Technology Co., Ltd.",
+        "displayName": "Raw Memory",
+        "logo": "./assets/icon.png",
+        "longDescription": "Recall preferences and project decisions across AI assistants, verify verbatim source quotes, and update outdated memories on your local machine.",
+        "privacyPolicyURL": "https://rawmemory.app/privacy",
+        "shortDescription": "Local memory across assistants",
+        "supportURL": "https://github.com/rawmemory/raw-memory/issues",
+        "termsOfServiceURL": "https://shuxingapp.com/terms",
+        "websiteURL": "https://rawmemory.app"
+      },
       "requires_local_executor": true
     }
   },
