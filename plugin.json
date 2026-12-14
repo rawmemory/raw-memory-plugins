@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "author": {
+    "name": "Raw Memory",
+    "url": "https://rawmemory.app"
+  },
+  "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
+  "displayName": "Raw Memory",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true
+    }
+  },
+  "homepage": "https://rawmemory.app/plugins",
+  "keywords": [
+    "memory",
+    "personal-memory",
+    "local-first",
+    "context",
+    "agent-skills"
+  ],
+  "license": "MIT",
+  "logo": "assets/icon.svg",
+  "name": "raw-memory",
+  "repository": "https://github.com/rawmemory/raw-memory-plugins",
+  "suggestedPrompts": [
+    "What did we decide last time?",
+    "上次约定的周报格式是什么？"
+  ],
+  "version": "0.1.0"
+}

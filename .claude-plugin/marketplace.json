@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
+    "version": "0.1.0"
+  },
+  "name": "raw-memory",
+  "owner": {
+    "name": "Raw Memory"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Raw Memory",
+        "url": "https://rawmemory.app"
+      },
+      "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
+      "displayName": "Raw Memory",
+      "homepage": "https://rawmemory.app/plugins",
+      "keywords": [
+        "memory",
+        "personal-memory",
+        "local-first",
+        "context",
+        "agent-skills"
+      ],
+      "license": "MIT",
+      "name": "raw-memory",
+      "repository": "https://github.com/rawmemory/raw-memory-plugins",
+      "source": "./",
+      "version": "0.1.0"
+    }
+  ]
+}

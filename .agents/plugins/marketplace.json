@@ -1,0 +1,20 @@
+{
+  "interface": {
+    "displayName": "Raw Memory"
+  },
+  "name": "raw-memory",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "raw-memory",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./",
+        "source": "local"
+      }
+    }
+  ]
+}
