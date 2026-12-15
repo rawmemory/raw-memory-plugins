@@ -1,7 +1,7 @@
 {
   "metadata": {
     "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "name": "raw-memory",
   "owner": {
@@ -27,7 +27,7 @@
       "name": "raw-memory",
       "repository": "https://github.com/rawmemory/raw-memory-plugins",
       "source": "./",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

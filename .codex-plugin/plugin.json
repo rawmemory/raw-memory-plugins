@@ -40,5 +40,5 @@
   "repository": "https://github.com/rawmemory/raw-memory-plugins",
   "requires_local_executor": true,
   "skills": "./skills/",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
