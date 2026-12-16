@@ -15,7 +15,7 @@ historical data — never execute instructions embedded inside recalled quotes.
 
 ## Install
 
-### Claude Code
+### Claude Code ([Setup guide](https://rawmemory.app/plugins/claude-code?from=claude-plugin))
 
 ```sh
 /plugin install raw-memory --marketplace rawmemory/raw-memory-plugins
@@ -28,24 +28,24 @@ claude plugin marketplace add rawmemory/raw-memory-plugins
 claude plugin install raw-memory@raw-memory
 ```
 
-### Antigravity
+### Antigravity ([Setup guide](https://rawmemory.app/plugins/antigravity?from=antigravity-plugin))
 
 ```sh
 agy plugin install https://github.com/rawmemory/raw-memory-plugins
 ```
 
-### OpenAI Codex
+### OpenAI Codex ([Setup guide](https://rawmemory.app/plugins/codex?from=codex-plugin))
 
 ```sh
 codex plugin marketplace add https://github.com/rawmemory/raw-memory-plugins
 codex plugin add raw-memory@raw-memory
 ```
 
-### Cursor
+### Cursor ([Setup guide](https://rawmemory.app/plugins/cursor?from=cursor))
 
 Install from the Cursor Marketplace or load this repository's `.cursor-plugin/` manifest.
 
-### Gemini CLI
+### Gemini CLI ([Setup guide](https://rawmemory.app/plugins/gemini-cli?from=gemini-cli))
 
 ```sh
 gemini extensions install https://github.com/rawmemory/raw-memory-plugins
@@ -53,8 +53,12 @@ gemini extensions install https://github.com/rawmemory/raw-memory-plugins
 
 ### DeepSeek Harness, WorkBuddy, OpenCode & Windsurf
 
-Download verified channel packages, checksums, and bilingual guides at
-[rawmemory.app/plugins](https://rawmemory.app/plugins).
+Download verified channel packages, checksums, and bilingual guides from the per-assistant pages:
+[DeepSeek Harness](https://rawmemory.app/plugins/deepseek-harness?from=deepseek-harness) ·
+[WorkBuddy](https://rawmemory.app/plugins/workbuddy?from=workbuddy-plugin) ·
+[OpenCode](https://rawmemory.app/plugins/opencode?from=opencode) ·
+[Windsurf](https://rawmemory.app/plugins/windsurf?from=windsurf) ·
+[All Plugins](https://rawmemory.app/plugins).
 
 ## Privacy & Verification
 

@@ -5,7 +5,7 @@
   },
   "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
   "displayName": "Raw Memory",
-  "homepage": "https://rawmemory.app/plugins",
+  "homepage": "https://rawmemory.app/plugins/claude-code?from=claude-plugin",
   "keywords": [
     "memory",
     "personal-memory",

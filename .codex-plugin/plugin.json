@@ -4,7 +4,7 @@
     "url": "https://rawmemory.app"
   },
   "description": "Recall preferences and decisions across assistants, check the original words and replace outdated memories.",
-  "homepage": "https://rawmemory.app/plugins",
+  "homepage": "https://rawmemory.app/plugins/codex?from=codex-plugin",
   "interface": {
     "brandColor": "#111111",
     "capabilities": [
